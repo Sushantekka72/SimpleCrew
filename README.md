@@ -1,89 +1,95 @@
 <div align="center">
 
-# 💰 SimpleCrew
+# 💳 SimpleCrew
 
-### A Modern Crew Banking Dashboard
+### Modern Personal Finance & Crew Banking Dashboard
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue?style=for-the-badge&logo=python)
-![Flask](https://img.shields.io/badge/Flask-2.0+-black?style=for-the-badge&logo=flask)
-![SQLite](https://img.shields.io/badge/SQLite-Database-blue?style=for-the-badge&logo=sqlite)
+A clean, responsive, and feature-rich financial dashboard built with **Python**, **Flask**, and **SQLite** for managing personal finances, savings, expenses, and family accounts.
+
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-Framework-000000?style=for-the-badge&logo=flask)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker)
+![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
+
+</p>
 
 </div>
 
 ---
 
-# 📖 Overview
+# 📖 About
 
-SimpleCrew is a modern personal finance dashboard built with **Python** and **Flask** that enhances the Crew Banking experience. It provides a clean interface for tracking transactions, managing expenses, monitoring savings, and organizing financial data.
+SimpleCrew is a modern web application that provides an intuitive interface for managing finances. The application integrates budgeting, expense tracking, savings goals, transaction history, and family account management into a single dashboard.
 
-This repository is maintained as a **learning project** to explore full-stack Python development, Flask, SQLite, Docker, and modern web application architecture.
-
----
-
-# ✨ Features
-
-- 📊 Financial Dashboard
-- 💰 Expense Management
-- 🎯 Savings Goals
-- 💳 Card Management
-- 👨‍👩‍👧 Family Account Support
-- 🔐 Secure Authentication
-- 🌙 Dark Mode
-- 📱 Responsive Design
-- ⚡ Progressive Web App (PWA)
+This repository is maintained for **learning, experimentation, and software development practice**, focusing on Python backend development, database integration, and full-stack web application architecture.
 
 ---
 
-# 🛠 Tech Stack
+# ✨ Key Features
 
-| Category | Technologies |
-|----------|--------------|
+## 💰 Financial Dashboard
+
+- Real-time balance overview
+- Safe-to-Spend calculation
+- Transaction history
+- Account summary
+
+## 📊 Expense Management
+
+- Bill tracking
+- Expense categorization
+- Monthly spending analysis
+- Budget monitoring
+
+## 🎯 Savings Goals
+
+- Savings pockets
+- Goal tracking
+- Fund transfers
+- Progress visualization
+
+## 💳 Card Management
+
+- Physical & Virtual Cards
+- Spend source management
+- Family cards
+- Credit card overview
+
+## 🔒 Authentication
+
+- Secure login
+- Password management
+- Session handling
+- Passkey (WebAuthn) support
+
+## 🎨 User Experience
+
+- Responsive design
+- Dark Mode
+- Progressive Web App (PWA)
+- Mobile friendly
+
+---
+
+# 🛠️ Technology Stack
+
+| Category | Technology |
+|-----------|------------|
 | Backend | Python, Flask |
+| Frontend | HTML5, CSS3, JavaScript |
 | Database | SQLite |
-| Frontend | HTML, CSS, JavaScript |
+| Authentication | Flask Login, WebAuthn |
 | Containerization | Docker |
 | Version Control | Git & GitHub |
 
 ---
 
-# 🚀 Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/Sushantekka72/SimpleCrew.git
-```
-
-Go into the project
-
-```bash
-cd SimpleCrew
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the application
-
-```bash
-python app.py
-```
-
-Open your browser
-
-```
-http://localhost:8080
-```
-
----
-
 # 📂 Project Structure
 
-```
+```text
 SimpleCrew/
 │
 ├── app.py
@@ -91,6 +97,9 @@ SimpleCrew/
 ├── Dockerfile
 ├── docker-compose.yml
 ├── static/
+│   ├── css/
+│   ├── js/
+│   └── images/
 ├── templates/
 ├── data/
 └── README.md
@@ -98,49 +107,122 @@ SimpleCrew/
 
 ---
 
-# 📚 What I Learned
+# 🚀 Getting Started
 
-This project helped me understand:
+### Clone Repository
 
-- Flask Application Structure
-- REST APIs
+```bash
+git clone https://github.com/Sushantekka72/SimpleCrew.git
+```
+
+### Navigate to Project
+
+```bash
+cd SimpleCrew
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Application
+
+```bash
+python app.py
+```
+
+Open your browser and visit
+
+```
+http://localhost:8080
+```
+
+---
+
+# 📸 Preview
+
+> Add screenshots of your dashboard here.
+
+Example:
+
+```
+images/dashboard.png
+images/expenses.png
+images/cards.png
+```
+
+---
+
+# 📚 Learning Outcomes
+
+Working on this project strengthened my understanding of:
+
+- Python Programming
+- Flask Framework
+- RESTful APIs
 - SQLite Database
-- User Authentication
-- Docker Basics
+- Authentication Systems
+- Docker
+- Responsive Web Design
 - Git & GitHub Workflow
-- Responsive UI Design
 
 ---
 
-# 🎯 Future Improvements
+# 🚧 Future Enhancements
 
-- Add Charts & Analytics
-- Improve UI/UX
-- Export Reports
-- Notification System
-- AI-powered Expense Insights
-
----
-
+- AI-powered expense analysis
+- Interactive financial analytics
+- Notification system
+- Export reports (PDF/Excel)
+- Cloud deployment
+- Multi-user support
 
 ---
 
----
+# 🤝 Contributing
 
-# 👨‍💻 Author
+Contributions, issues, and feature requests are welcome.
 
-**Sushant Ekka**
+If you would like to contribute:
 
-- 🎓 B.Tech ECE, BIT Mesra
-- 💻 Python | SQL | Power BI
-- 🌱 Learning Software Development
-
-GitHub:
-https://github.com/Sushantekka72
-
-LinkedIn:
-https://linkedin.com/in/sushant-ekka-b585913b0
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push your branch
+5. Open a Pull Request
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star.
+# 📜 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+# 🙏 Acknowledgements
+
+This repository is based on the open-source **SimpleCrew** project and is maintained for educational purposes and software development practice.
+
+Special thanks to the original contributors for making the project available to the open-source community.
+
+---
+
+<div align="center">
+
+## 👨‍💻 Maintained By
+
+### **Sushant Ekka**
+
+**B.Tech | Electronics & Communication Engineering**
+
+**Birla Institute of Technology, Mesra**
+
+📧 **sushantekka72@gmail.com**
+
+🔗 **LinkedIn:** https://linkedin.com/in/sushant-ekka-b585913b0
+
+⭐ If you found this repository useful, consider giving it a star.
+
+</div>
