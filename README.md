@@ -119,22 +119,11 @@ This project helped me understand:
 - Export Reports
 - Notification System
 - AI-powered Expense Insights
-- Multi-language Support
 
 ---
 
-# 📸 Screenshots
-
-_Add screenshots here._
 
 ---
-
-# 🙌 Acknowledgements
-
-This project is based on the open-source **SimpleCrew** project and is used for learning, exploration, and personal development.
-
-Original Project:
-https://github.com/Nerdykidtech/SimpleCrew
 
 ---
 
